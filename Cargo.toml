@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-quebec-requests"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 privacy requests (ss. 27-34) for Laravel for Rust: open, verify, fulfil access/portability exports and deletion, 30-day deadline (deemed refused), overdue checks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-requests"
+keywords = ["laravel", "quebec", "law-25", "privacy", "requests"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust-quebec = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
