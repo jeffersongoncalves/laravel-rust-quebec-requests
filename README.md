@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec Requests
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-requests?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-requests/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-requests/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-requests/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec-requests?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 privacy requests (ss. 27 to 34) for [Laravel for Rust](https://laravel.com/rust): open a request, verify the requester, fulfil access and portability (a JSON export in a structured, commonly used format written to a disk, s. 27) and deletion (the privacy engine's anonymization, s. 28) on their own, answer the other rights by hand, track the 30-day deadline (an unanswered request is deemed refused, s. 32) and list overdue requests. Exports and deletion run on [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) over the models declared on [laravel-rust-quebec](https://github.com/jeffersongoncalves/laravel-rust-quebec).
 
 Rust port of [jeffersongoncalves/laravel-quebec-requests](https://github.com/jeffersongoncalves/laravel-quebec-requests).
